@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Fabian Beyerlein&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 56, Total Commits  (last year) : 1391, Total PRs: 1102, Total Issues: 525, Contributed to (last year): 12</desc>
+        <desc id="descId">Total Stars Earned: 56, Total Commits  (last year) : 1377, Total PRs: 1105, Total Issues: 525, Contributed to (last year): 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 46.06288121323538;
+        stroke-dashoffset: 46.09792571985739;
       }
     }
   
